@@ -1,0 +1,8 @@
+id = "buildout-snippets"
+name = "Buildout Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for Buildout."
+repository = "https://github.com/example/buildout-snippets"
+snippets = ['./snippets/buildout.json']

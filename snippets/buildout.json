@@ -1,0 +1,77 @@
+{
+  "Print to output": {
+    "prefix": "print",
+    "body": [
+      "<p>${1:text}</p>"
+    ],
+    "description": "Print a value to output"
+  },
+  "Import statement": {
+    "prefix": "import",
+    "body": [
+      "<link rel=\"${1:rel}\" href=\"${2:href}\">"
+    ],
+    "description": "Import a dependency"
+  },
+  "Function definition": {
+    "prefix": "fn",
+    "body": [
+      "<tag>${1:content}</tag>"
+    ],
+    "description": "Element"
+  },
+  "If statement": {
+    "prefix": "if",
+    "body": [
+      "<a href=\"${1:url}\">${2:text}</a>"
+    ],
+    "description": "Link"
+  },
+  "For loop": {
+    "prefix": "for",
+    "body": [
+      "<ul>",
+      "\t<li>${1:item}</li>",
+      "</ul>"
+    ],
+    "description": "List"
+  },
+  "Class definition": {
+    "prefix": "class",
+    "body": [
+      "<div class=\"${1:name}\">$0</div>"
+    ],
+    "description": "Div"
+  },
+  "Main entry point": {
+    "prefix": "main",
+    "body": [
+      "<!DOCTYPE html>",
+      "<html>",
+      "<head><title>${1:title}</title></head>",
+      "<body>",
+      "\t$0",
+      "</body>",
+      "</html>"
+    ],
+    "description": "HTML boilerplate"
+  },
+  "TODO comment": {
+    "prefix": "todo",
+    "body": [
+      "<!-- ${1:comment} --> TODO: ${1:message}",
+      "$0"
+    ],
+    "description": "Add a TODO comment"
+  },
+  "Comment banner": {
+    "prefix": "cmm",
+    "body": [
+      "<!-- ${1:comment} --> ========================================",
+      "<!-- ${1:comment} --> ${1:Section}",
+      "<!-- ${1:comment} --> ========================================",
+      "$0"
+    ],
+    "description": "Add a comment banner"
+  }
+}
